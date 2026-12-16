@@ -222,10 +222,8 @@ export function generateSiteGraphSchema(nap: {
         image: BRAND_ASSETS.organizationLogo,
         address: {
           '@type': 'PostalAddress',
-          streetAddress: '3185 St. Rose Parkway, Suite 100',
           addressLocality: 'Henderson',
           addressRegion: 'NV',
-          postalCode: '89052',
           addressCountry: 'US',
         },
         sameAs: [...ORGANIZATION_SAME_AS],

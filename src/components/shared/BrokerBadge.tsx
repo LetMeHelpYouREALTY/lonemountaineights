@@ -23,7 +23,7 @@ export function BrokerBadge({ className = '' }: BrokerBadgeProps) {
         className="h-auto w-[200px] max-w-full object-contain"
       />
       <span className="text-center text-[11px] leading-snug text-slate-600">
-        Broker of record affiliation · {BROKERAGE.officeAddress}
+        Nevada License S.0197614.LLC
       </span>
     </a>
   );

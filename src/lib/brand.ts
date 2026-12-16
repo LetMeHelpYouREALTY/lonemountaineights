@@ -18,7 +18,6 @@ export const BROKERAGE = {
   url: 'https://www.bhhsnv.com/',
   nationalUrl: 'https://www.bhhs.com/',
   brokerOfRecord: 'Forrest Barbee',
-  officeAddress: '3185 St. Rose Parkway, Suite 100, Henderson, NV 89052',
 } as const;
 
 /** Third-party ratings change; re-check the profile before editing copy that cites these numbers. */
